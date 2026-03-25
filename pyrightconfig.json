@@ -1,0 +1,14 @@
+{
+  "include": [
+    "."
+  ],
+  "extraPaths": [
+    "backend",
+    "vedic_rag"
+  ],
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "none"
+}

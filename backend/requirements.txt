@@ -1,0 +1,33 @@
+# Core framework
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Data validation
+pydantic>=2.0.0
+
+# LLM Backends (install at least one)
+groq>=0.9.0              # Groq Cloud (LLaMA 3) — recommended, free tier available
+openai>=1.30.0           # OpenAI (GPT-4o-mini) — optional fallback
+
+# Translation & Language Detection
+deep-translator>=1.11.4  # GoogleTranslator wrapper (free, no API key needed)
+langdetect>=1.0.9        # Statistical language detection
+
+# Utilities
+python-dotenv>=1.0.0     # Load .env variables
+httpx>=0.27.0            # Async HTTP client (used by Groq SDK)
+tiktoken>=0.7.0          # Token counting for LLM context windows
+
+# Machine Translation
+transformers
+sentencepiece
+sacremoses
+torch
+
+# RAG specific
+chromadb>=0.5.0
+redis>=5.0.0
+sentence-transformers>=2.2.0
+
+# Blockchain
+web3>=6.0.0

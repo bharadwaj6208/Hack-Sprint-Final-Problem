@@ -1,0 +1,18 @@
+{
+  "source_directories": [
+    {
+      "import_root": ".",
+      "source": "."
+    }
+  ],
+  "search_path": [
+    "./backend",
+    "./vedic_rag",
+    "./.venv/Lib/site-packages"
+  ],
+  "python_version": "3.11",
+  "ignore_all_errors": false,
+  "exclude": [
+    "**/node_modules/**"
+  ]
+}

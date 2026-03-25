@@ -1,0 +1,10 @@
+{
+  "source_directories": [
+    {
+      "import_root": ".",
+      "source": "."
+    }
+  ],
+  "python_version": "3.11",
+  "ignore_all_errors": false
+}
